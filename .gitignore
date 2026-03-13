@@ -1,0 +1,10 @@
+Openpifpaf_merged.pdf
+/__pycache__
+/dataset
+/models/__pycache__
+/models/leg-raises_lstm.pth
+/models/plank_lstm.pth
+/models/pull-up_lstm.pth
+/models/push-up_lstm.pth
+/models/squat_lstm.pth
+/keypoints_data
